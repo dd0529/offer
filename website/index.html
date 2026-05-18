@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="极简严明・全网求职就业避坑终极指南 — AI 整合全网真实案例，覆盖投递、面试、合同、入职、维权全流程" />
+  <meta name="theme-color" content="#C81E1E" />
+  <title>极简严明・全网求职就业避坑终极指南</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+</head>
+<body>
+
+  <!-- ═══ Header ═══ -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="header-logo" href="#" onclick="renderOverview(); return false;">
+        <span class="shield">🛡️</span> 极简严明
+      </a>
+      <nav class="header-nav">
+        <a class="nav-link active" data-part="overview" href="#" onclick="renderOverview(); return false;">概览</a>
+        <a class="nav-link" data-part="1" href="#" onclick="showPart(1); return false;">投递</a>
+        <a class="nav-link" data-part="2" href="#" onclick="showPart(2); return false;">面试</a>
+        <a class="nav-link" data-part="3" href="#" onclick="showPart(3); return false;">合同</a>
+        <a class="nav-link" data-part="4" href="#" onclick="showPart(4); return false;">维权</a>
+        <a class="nav-link" data-part="5" href="#" onclick="showPart(5); return false;">特殊人群</a>
+        <a class="nav-link" data-part="6" href="#" onclick="showPart(6); return false;">自查</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()" title="菜单">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══ Main App ═══ -->
+  <main id="app"></main>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="footer">
+    <p>极简严明・全网求职就业避坑终极指南 &copy; 2026 &nbsp;|&nbsp;
+      AI 整合全网真实案例版 &nbsp;|&nbsp;
+      <a href="https://github.com/">GitHub 开源</a> &nbsp;|&nbsp;
+      持续更新中
+    </p>
+    <p style="margin-top:8px;font-size:12px;color:var(--gray-500);">
+      本指南仅供参考，具体法律问题请咨询专业律师。案例来源于网络公开信息，已做脱敏处理。
+    </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

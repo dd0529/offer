@@ -1,0 +1,37 @@
+# PDF 生成文件（但不忽略主页 PDF）
+*.pdf
+*.fpdf
+!极简严明-求职避坑指南.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 采集数据
+data/*.json
+data/manual/
+
+# 字体缓存
+fonts/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 环境
+.env
+venv/
+.venv/
